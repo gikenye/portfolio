@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Elias — web designer and front-end developer. He crafts responsive websites where technologies meet creativity." />
+  <title>Elias — Front-end Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Decorative side rail -->
+  <div class="side-rail" aria-hidden="true">
+    <span class="rail-line"></span>
+    <div class="rail-socials">
+      <a href="#" aria-label="GitHub">{ }</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="#home" class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Elias</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#home"><span class="hash">#</span>home</a>
+      <a href="#projects"><span class="hash">#</span>works</a>
+      <a href="#about"><span class="hash">#</span>about-me</a>
+      <a href="#contacts"><span class="hash">#</span>contacts</a>
+      <button class="lang" type="button">EN <span>▾</span></button>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <h1>Elias is a <span class="accent">web designer</span> and <span class="accent">front-end developer</span></h1>
+        <p>He crafts responsive websites where technologies meet creativity.</p>
+        <a href="#contacts" class="btn btn-primary">Contact me!!</a>
+      </div>
+      <div class="hero-art">
+        <span class="logo-outline" aria-hidden="true"></span>
+        <div class="hero-img-frame">
+          <img src="assets/hero.png" alt="Portrait of Elias" />
+        </div>
+        <span class="dots dots-hero" aria-hidden="true"></span>
+        <div class="status-chip">
+          <span class="status-square"></span>
+          Currently working on <strong>Portfolio</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote -->
+    <section class="quote">
+      <span class="q q-open">&#8220;</span>
+      <p>With great power comes great electricity bill</p>
+      <span class="q q-close">&#8220;</span>
+      <span class="quote-author">- Dr. Who</span>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" id="projects">
+      <div class="section-head">
+        <h2><span class="accent">#</span>projects</h2>
+        <span class="head-line"></span>
+        <a href="#projects" class="head-link">View all <span class="arrow">~~&gt;</span></a>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-img"><img src="assets/project-chertnodes.png" alt="ChertNodes" /></div>
+          <div class="card-tags">HTML <span>SCSS</span> Python <span>Flask</span></div>
+          <div class="card-body">
+            <h3>ChertNodes</h3>
+            <p>Minecraft servers hosting</p>
+            <div class="card-actions">
+              <a href="#" class="btn">Live <span class="arrow">&lt;~&gt;</span></a>
+              <a href="#" class="btn btn-ghost">Cached <span class="arrow">&gt;=</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="assets/project-protectx.jpeg" alt="ProtectX" /></div>
+          <div class="card-tags">React <span>Express</span> Discord.js <span>Node.js</span></div>
+          <div class="card-body">
+            <h3>ProtectX</h3>
+            <p>Discord anti-crash bot</p>
+            <div class="card-actions">
+              <a href="#" class="btn">Live <span class="arrow">&lt;~&gt;</span></a>
+              <a href="#" class="btn btn-ghost">Cached <span class="arrow">&gt;=</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="assets/project-kahoot.jpeg" alt="Kahoot Answers Viewer" /></div>
+          <div class="card-tags">CSS <span>Express</span> Node.js</div>
+          <div class="card-body">
+            <h3>Kahoot Answers Viewer</h3>
+            <p>Get answers to your kahoot quiz</p>
+            <div class="card-actions">
+              <a href="#" class="btn">Live <span class="arrow">&lt;~&gt;</span></a>
+              <a href="#" class="btn btn-ghost">Cached <span class="arrow">&gt;=</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills" id="skills">
+      <div class="section-head">
+        <h2><span class="accent">#</span>skills</h2>
+        <span class="head-line"></span>
+      </div>
+      <div class="skills-grid">
+        <div class="skills-deco" aria-hidden="true">
+          <span class="sq sq-1"></span>
+          <span class="sq sq-2"></span>
+          <span class="dots dots-sm dots-a"></span>
+          <span class="dots dots-sm dots-b"></span>
+        </div>
+        <div class="skill-cols">
+          <div class="skill-box">
+            <h4>Languages</h4>
+            <p>TypeScript Lua<br />Python JavaScript</p>
+          </div>
+          <div class="skill-box">
+            <h4>Databases</h4>
+            <p>SQLite PostgreSQL<br />Mongo</p>
+          </div>
+          <div class="skill-box">
+            <h4>Tools</h4>
+            <p>VSCode Neovim Linux<br />Figma XFCE Arch<br />Git Font Awesome</p>
+          </div>
+          <div class="skill-box">
+            <h4>Other</h4>
+            <p>HTML CSS EJS<br />SCSS REST API</p>
+          </div>
+          <div class="skill-box">
+            <h4>Frameworks</h4>
+            <p>React Vue<br />Disnake Discord.js<br />Flask</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="section-head">
+        <h2><span class="accent">#</span>about-me</h2>
+        <span class="head-line"></span>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>Hello, i'm Elias! I'm a self-taught front-end developer based in Kyiv, Ukraine. I can develop responsive websites from scratch and raise them into modern user-friendly web experiences.</p>
+          <p>Transforming my creativity and knowledge into websites has been my passion for over a year. I have been helping various clients to establish their presence online. I always strive to learn about the newest technologies and frameworks.</p>
+          <a href="#contacts" class="btn">Read more <span class="arrow">~~&gt;</span></a>
+        </div>
+        <div class="about-art">
+          <span class="dots dots-sm dots-c" aria-hidden="true"></span>
+          <div class="about-img-frame">
+            <img src="assets/hooded-sitting.png" alt="Elias" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="contacts" id="contacts">
+      <div class="section-head">
+        <h2><span class="accent">#</span>contacts</h2>
+        <span class="head-line"></span>
+      </div>
+      <div class="contacts-grid">
+        <p class="contacts-text">I'm interested in freelance opportunities. However, if you have other requests or questions, don't hesitate to contact me.</p>
+        <div class="contact-card">
+          <h4>Message me here</h4>
+          <p><span class="ic">✉</span> elias@dev.me</p>
+          <p><span class="ic">◈</span> @elias.designs</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>Elias</span>
+          <span class="footer-email">elias@dev.me</span>
+        </a>
+        <p>Web designer and front-end developer</p>
+      </div>
+      <div class="footer-media">
+        <h4>Media</h4>
+        <div class="footer-icons">
+          <a href="#" aria-label="GitHub">GH</a>
+          <a href="#" aria-label="Figma">Fig</a>
+          <a href="#" aria-label="Dribbble">Dr</a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© Copyright 2026. Made by Elias</p>
+  </footer>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav>
+      <a href="#home"><span class="hash">#</span>home</a>
+      <a href="#projects"><span class="hash">#</span>works</a>
+      <a href="#about"><span class="hash">#</span>about-me</a>
+      <a href="#contacts"><span class="hash">#</span>contacts</a>
+    </nav>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
